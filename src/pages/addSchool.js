@@ -1,6 +1,7 @@
-"use client";
+
 import React from 'react';
 import { useForm } from 'react-hook-form';
+import Link from 'next/link';
 
 const Home = () => {
   const { register, handleSubmit, formState: { errors } } = useForm();
@@ -42,6 +43,13 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-2xl mx-auto">
+        <div className="mb-6 flex justify-start">
+          <Link href="/">
+            <button className="px-5 py-2 rounded-xl font-semibold text-white bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-purple-700 hover:to-indigo-700 shadow-md hover:shadow-lg transition-all">
+              Back to Home
+            </button>
+          </Link>
+        </div>
         <div className="bg-white rounded-2xl shadow-xl p-6 sm:p-8 md:p-10">
           <div className="mb-8">
             <h1 className="text-3xl font-bold text-gray-900 mb-2">School Information</h1>
