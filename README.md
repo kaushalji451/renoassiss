@@ -1,9 +1,9 @@
-Reno Assissment
+# Reno Assissment
 
 
-This is a full-stack web application built with Next.js for both frontend and backend, using MySQL as the database and Prisma as the ORM.
+### This is a full-stack web application built with Next.js for both frontend and backend, using MySQL as the database and Prisma as the ORM.
 
-Table of Contents
+## Table of Contents
 
 Technologies Used
 
@@ -31,7 +31,7 @@ ORM: Prisma
 
 Other Libraries: multer, lucide-react, React-router-form
 
-Features
+## Features
 
 Full-stack Next.js application
 
@@ -42,20 +42,20 @@ API routes handled in Next.js backend
 Responsive UI 
 
 
-Setup and Installation
+### Setup and Installation
 
 Clone the repository
 
-git clone (https://github.com/kaushalji451/renoassissment.git)
+git clone (https://github.com/kaushalji451/renoassiss.git)
 cd renoassissments
 
 
-Install dependencies
+### Install dependencies
 
 pnpm install
 
 
-Setup environment variables
+### Setup environment variables
 
 Create a .env file in the root directory:
 
@@ -64,7 +64,7 @@ DATABASE_URL="mysql://USER:PASSWORD@HOST:PORT/DATABASE_NAME"
 
 Replace USER, PASSWORD, HOST, PORT, and DATABASE_NAME with your MySQL credentials.
 
-Database Configuration
+###Database Configuration
 
 Initialize Prisma
 
@@ -91,9 +91,9 @@ Start the development server:
 npm run dev
 
 
-The app will be available at: http://localhost:3000
+### The app will be available at: http://localhost:3000
 
-Folder Structure
+### Folder Structure
 /prisma
   schema.prisma        # Prisma schema
 /pages
@@ -102,7 +102,7 @@ Folder Structure
 /components            # React components
 /styles                # CSS / Tailwind files
 
-Contributing
+### Contributing
 
 Fork the repository
 
@@ -116,7 +116,7 @@ Push to the branch: git push origin feature-name
 
 Open a Pull Request
 
-License
+### License
 
 This project is licensed under the MIT License - see the LICENSE
  file for details.
